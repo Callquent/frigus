@@ -11,7 +11,7 @@ import { daysLeft } from "./fridge.utils";
 import { useFridge } from "./useFridge";
 
 export default function FridgeView() {
-  const { items, loaded, save, update, remove } = useFridge();
+  const { items, loaded, save, remove } = useFridge();
   const [open, setOpen] = useState(false);
   const [editing, setEditing] = useState<FridgeItem | null>(null);
   const [query, setQuery] = useState("");
@@ -62,7 +62,10 @@ export default function FridgeView() {
             <div className={low ? "alert-low" : ""}><strong>{low}</strong><span>à racheter</span></div>
           </div>
 
-          <input type="search" className="form-control mb-2" placeholder="Rechercher un produit" value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Rechercher un produit" />
+          <div className="search mb-2">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m21 21-4.3-4.3" /></svg>
+            <input type="search" className="form-control" placeholder="Rechercher un produit" value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Rechercher un produit" />
+          </div>
           <div className="chips mb-3">
             <button className={`chip ${cat === "" ? "active" : ""}`} onClick={() => setCat("")}>Tout</button>
             {presentCats.map((c) => (
@@ -76,6 +79,7 @@ export default function FridgeView() {
 
       {loaded && items.length === 0 && (
         <div className="empty">
+          <FridgeIcon size={40} />
           <p className="mb-3">Le frigo est vide. Ajoutez vos premiers produits pour suivre les dates et préparer vos courses.</p>
           {!open && <button className="btn btn-ink" onClick={() => setOpen(true)}>Ajouter un produit</button>}
         </div>
@@ -85,7 +89,7 @@ export default function FridgeView() {
 
       <div className="d-grid gap-2">
         {visible.map((item) => (
-          <FridgeItemRow key={item.id} item={item} onQuantity={(id, quantity) => update(id, { quantity })} onEdit={startEdit} onRemove={remove} />
+          <FridgeItemRow key={item.id} item={item} onEdit={startEdit} onRemove={remove} />
         ))}
       </div>
     </>
