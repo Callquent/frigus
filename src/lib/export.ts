@@ -1,4 +1,4 @@
-import { CATEGORIES } from "@/lib/constants";
+import { CATEGORIES } from "./constants";
 import type { ShoppingItem } from "@/types";
 
 // Texte de la liste : uniquement les articles restant à acheter, groupés par catégorie

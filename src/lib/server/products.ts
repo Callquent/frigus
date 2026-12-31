@@ -1,4 +1,4 @@
-import { prisma } from "@/lib/prisma";
+import { prisma } from "@/lib/db";
 
 export function upsertProduct(name: string, category?: string, unit?: string) {
   const clean = name.trim();

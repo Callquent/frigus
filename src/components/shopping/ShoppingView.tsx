@@ -4,10 +4,10 @@ import { useState } from "react";
 import CategoryIcon from "@/components/ui/CategoryIcon";
 import { CATEGORIES } from "@/lib/constants";
 import type { ShoppingItem } from "@/types";
-import { buildListText, copyText, downloadText, shareText } from "./export";
+import { buildListText, copyText, downloadText, shareText } from "@/lib/export";
 import ShoppingForm from "./ShoppingForm";
 import ShoppingItemRow from "./ShoppingItemRow";
-import { useShopping } from "./useShopping";
+import { useShopping } from "@/hooks/useShopping";
 
 export default function ShoppingView() {
   const { items, loaded, save, toggle, remove, checkout } = useShopping();

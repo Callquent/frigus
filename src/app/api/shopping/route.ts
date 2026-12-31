@@ -1,5 +1,5 @@
-import { handle, json } from "@/server/http";
-import { addShoppingItem, listShopping } from "@/server/shopping";
+import { handle, json } from "@/lib/server/http";
+import { addShoppingItem, listShopping } from "@/lib/server/shopping";
 
 export const dynamic = "force-dynamic";
 

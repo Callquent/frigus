@@ -1,4 +1,4 @@
-import { prisma } from "@/lib/prisma";
+import { prisma } from "@/lib/db";
 import { HttpError } from "./http";
 import { updateProduct, upsertProduct } from "./products";
 

@@ -1,5 +1,5 @@
-import { deleteFridgeItem, updateFridgeItem } from "@/server/fridge";
-import { handle, idFrom, json, noContent } from "@/server/http";
+import { deleteFridgeItem, updateFridgeItem } from "@/lib/server/fridge";
+import { handle, idFrom, json, noContent } from "@/lib/server/http";
 
 type Ctx = { params: Promise<{ id: string }> };
 

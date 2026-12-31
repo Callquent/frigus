@@ -1,4 +1,4 @@
-import FridgeView from "@/features/fridge/FridgeView";
+import FridgeView from "@/components/fridge/FridgeView";
 
 export default function FridgePage() {
   return <FridgeView />;

@@ -7,8 +7,8 @@ import { CATEGORIES } from "@/lib/constants";
 import type { FridgeItem } from "@/types";
 import FridgeForm from "./FridgeForm";
 import FridgeItemRow from "./FridgeItemRow";
-import { daysLeft } from "./fridge.utils";
-import { useFridge } from "./useFridge";
+import { daysLeft } from "@/lib/fridge-utils";
+import { useFridge } from "@/hooks/useFridge";
 
 export default function FridgeView() {
   const { items, loaded, save, remove } = useFridge();

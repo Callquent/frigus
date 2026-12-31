@@ -1,5 +1,5 @@
-import { addFridgeItem, listFridge } from "@/server/fridge";
-import { handle, json } from "@/server/http";
+import { addFridgeItem, listFridge } from "@/lib/server/fridge";
+import { handle, json } from "@/lib/server/http";
 
 export const dynamic = "force-dynamic";
 

@@ -1,7 +1,7 @@
 import { EditIcon, TrashIcon } from "@/components/ui/ActionIcons";
 import CategoryIcon from "@/components/ui/CategoryIcon";
 import type { FridgeItem } from "@/types";
-import { daysLeft, expiryText } from "./fridge.utils";
+import { daysLeft, expiryText } from "@/lib/fridge-utils";
 
 interface Props {
   item: FridgeItem;

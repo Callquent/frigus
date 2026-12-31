@@ -1,5 +1,5 @@
-import { handle, json } from "@/server/http";
-import { checkoutShopping } from "@/server/shopping";
+import { handle, json } from "@/lib/server/http";
+import { checkoutShopping } from "@/lib/server/shopping";
 
 export async function POST() {
   return handle(async () => json(await checkoutShopping()));
